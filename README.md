@@ -1,3 +1,7 @@
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/satriax30-commits/makefun-boost-x-daily/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/satriax30-commits/makefun-boost-x-daily/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+
 # Boost make.fun's newest posts on X — entry
 
 Bounty: **Boost make.fun's newest posts on X** (`boost-x-daily-20261129-0000`,
